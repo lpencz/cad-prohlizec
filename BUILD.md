@@ -98,33 +98,37 @@ Vývoj s automatickým obnovováním na připojeném telefonu: `npx tauri androi
 
 ### Vydání – podepsané APK a AAB
 
-1. Vytvořte úložiště klíčů (jednou; soubor a hesla nikdy nedávejte do repozitáře):
+1. Úložiště klíčů se vytváří jednou (heslo se zadává interaktivně). Soubor `.jks` patří mimo projekt
+   a nikdy do repozitáře:
 
    ```powershell
-   keytool -genkey -v -keystore $HOME\cadprohlizec-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+   keytool -genkeypair -v -keystore C:\Users\<uživatel>\cadprohlizec-release.jks -storetype PKCS12 -alias cadprohlizec -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=Lpen.cz, O=Lpen.cz, C=CZ"
    ```
 
-2. Vytvořte `src-tauri/gen/android/keystore.properties` (je v `.gitignore`):
+   **Soubor `.jks` a heslo bezpečně zálohujte** (správce hesel, druhý disk). Bez nich nelze vydat
+   aktualizaci – Android přijme novou verzi jen se stejným podpisem.
+
+2. `src-tauri/gen/android/keystore.properties` (v `.gitignore`, nikomu neposílat):
 
    ```properties
-   storeFile=C:\\Users\\<uživatel>\\cadprohlizec-upload.jks
+   storeFile=C:/Users/<uživatel>/cadprohlizec-release.jks
+   keyAlias=cadprohlizec
    storePassword=<heslo>
-   keyAlias=upload
    keyPassword=<heslo>
    ```
 
-3. V `src-tauri/gen/android/app/build.gradle.kts` přidejte konfiguraci podepisování
-   (postup v [dokumentaci Tauri](https://v2.tauri.app/distribute/sign/android/)) – načte
-   `keystore.properties` do `signingConfigs` a použije ji pro `release`.
+   `app/build.gradle.kts` soubor načte do `signingConfigs` a použije pro `release`. Když soubor chybí,
+   release se sestaví nepodepsané (ladicí sestavení podpis nepotřebuje).
 
-4. Sestavení:
+3. Sestavení:
 
    ```powershell
-   npx tauri android build --apk     # podepsané APK
-   npx tauri android build --aab     # AAB pro Google Play
+   npx tauri android build --apk --target aarch64     # podepsané APK (64bit ARM – současné telefony)
+   npx tauri android build --aab                      # AAB pro Google Play (všechny architektury)
    ```
 
    Výstupy: `app/build/outputs/apk/universal/release/` a `app/build/outputs/bundle/universalRelease/`.
+   Podpis ověří `apksigner verify --print-certs <apk>` (Android SDK, `build-tools`).
 
 Identifikátor aplikace je `cz.lpen.cadprohlizec` (`src-tauri/tauri.conf.json`, v projektu Android
 `namespace` a `applicationId` v `app/build.gradle.kts` a balíček `MainActivity.kt`). Po prvním vydání
