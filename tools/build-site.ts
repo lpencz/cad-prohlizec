@@ -4,7 +4,7 @@
 // Sestaví webové stránky do složky site/ (nahrát na hosting, např. cad.lpen.cz):
 //   site/index.html        úvodní stránka (šablona web/index.html)
 //   site/app/              webová verze aplikace (Vite, base /app/)
-//   site/download/         instalátory Windows, přenosná verze ZIP, APK, SHA256SUMS.txt
+//   site/download/         instalátory Windows, přenosná verze ZIP, APK, uživatelská příručka PDF, SHA256SUMS.txt
 //
 // Instalátory musí být sestavené předem (npm run tauri build, npx tauri android build).
 // Chybějící soubor se na stránce zobrazí jako nedostupný.
@@ -84,6 +84,7 @@ const files: Record<string, { src: string | null; name: string }> = {
   MSI: { src: firstMatch(join(bundle, 'msi'), new RegExp(`_${v}_x64_.*\\.msi$`)), name: `cad-prohlizec-${v}-windows-x64.msi` },
   ZIP: { src: zip, name: `cad-prohlizec-${v}-windows-x64-portable.zip` },
   APK: { src: apkSrc, name: `cad-prohlizec-${v}-android.apk` },
+  PDF: { src: firstMatch(join(root, 'docs/manual'), /^CAD-prohlizec-manual\.pdf$/), name: `cad-prohlizec-${v}-prirucka.pdf` },
 };
 
 const sums: string[] = [];
