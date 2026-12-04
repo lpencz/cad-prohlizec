@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>CAD prohlížeč – uživatelská příručka</title>
+<!-- Zdroj uživatelské příručky. PDF: viz docs/manual/README.md -->
+<style>
+  @page { size: A4; margin: 18mm 17mm 20mm 17mm;
+    @bottom-center { content: counter(page); font: 9pt "Segoe UI", sans-serif; color: #6b7280; } }
+  @page :first { @bottom-center { content: none; } }
+  :root { --accent: #1f6feb; --muted: #5b6473; --line: #d8dde5; --soft: #f3f6fb; }
+  * { box-sizing: border-box; }
+  body { font: 10.5pt/1.5 "Segoe UI", "Noto Sans", Arial, sans-serif; color: #1c2430; margin: 0; }
+  h1, h2, h3 { line-height: 1.25; color: #111827; }
+  h2 { font-size: 17pt; margin: 0 0 10pt; padding-bottom: 5pt; border-bottom: 2px solid var(--accent); break-after: avoid; }
+  h3 { font-size: 12.5pt; margin: 14pt 0 5pt; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 18pt; }
+  li { margin-bottom: 2.5pt; }
+  section.chapter { break-before: page; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; font-size: 9.8pt; break-inside: auto; }
+  th, td { border: 1px solid var(--line); padding: 4pt 6pt; vertical-align: top; text-align: left; }
+  th { background: var(--soft); font-weight: 600; }
+  tr { break-inside: avoid; }
+  td.ic { width: 30pt; text-align: center; vertical-align: middle; }
+  td.ic svg { width: 17pt; height: 17pt; color: #1c2430; }
+  kbd { font: 9pt Consolas, monospace; background: #eef1f5; border: 1px solid #c9d0da; border-bottom-width: 2px; border-radius: 3pt; padding: 0 3pt; white-space: nowrap; }
+  .ui { font-weight: 600; }
+  figure { margin: 6pt 0 12pt; break-inside: avoid; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 4pt; }
+  figure.half img { max-width: 62%; }
+  figure.phone img { max-height: 120mm; }
+  figcaption { font-size: 9pt; color: var(--muted); margin-top: 3pt; }
+  .tip, .warn { border-left: 4px solid var(--accent); background: var(--soft); padding: 6pt 9pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .warn { border-color: #d97706; background: #fff7eb; }
+  .tip b:first-child, .warn b:first-child { display: block; margin-bottom: 1pt; }
+  .row { display: flex; gap: 12pt; align-items: flex-start; }
+  .row > * { flex: 1; }
+  /* Titulní strana */
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .cover img.logo { width: 34mm; height: 34mm; margin-bottom: 10mm; }
+  .cover h1 { font-size: 34pt; margin: 0; }
+  .cover .sub { font-size: 15pt; color: var(--muted); margin: 4mm 0 16mm; }
+  .cover .doc { font-size: 13pt; font-weight: 600; color: var(--accent); letter-spacing: .04em; text-transform: uppercase; }
+  .cover .meta { margin-top: auto; font-size: 10pt; color: var(--muted); }
+  .toc { columns: 2; column-gap: 14mm; padding: 0; list-style: none; }
+  .toc li { margin-bottom: 4pt; }
+  .toc a { color: inherit; text-decoration: none; }
+  a { color: var(--accent); }
+  svg.i { width: 1.25em; height: 1.25em; vertical-align: -0.28em; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <img class="logo" src="../../public/icon.svg" alt="">
+  <h1>CAD prohlížeč</h1>
+  <p class="sub">Rychlý prohlížeč výkresů DWG a DXF</p>
+  <p class="doc">Uživatelská příručka</p>
+  <p>Windows · Android · webový prohlížeč</p>
+  <div class="meta">
+    Verze aplikace 0.1.0 · 4. prosince 2026<br>
+    © 2026 Lpen.cz · <a href="https://cad.lpen.cz">cad.lpen.cz</a> · licence GNU GPL 3.0 nebo novější
+  </div>
+</div>
+
+<section class="chapter">
+<h2>Obsah</h2>
+<ol class="toc">
+  <li><a href="#k1">1. Co aplikace umí</a></li>
+  <li><a href="#k2">2. Instalace</a></li>
+  <li><a href="#k3">3. Otevření výkresu</a></li>
+  <li><a href="#k4">4. Hlavní okno</a></li>
+  <li><a href="#k5">5. Pohyb ve výkresu</a></li>
+  <li><a href="#k6">6. Model a rozvržení</a></li>
+  <li><a href="#k7">7. Hladiny</a></li>
+  <li><a href="#k8">8. Hledání textu</a></li>
+  <li><a href="#k9">9. Vzhled a celá obrazovka</a></li>
+  <li><a href="#k10">10. Export do PDF a obrázků</a></li>
+  <li><a href="#k11">11. Tisk</a></li>
+  <li><a href="#k12">12. Aplikace v telefonu</a></li>
+  <li><a href="#k13">13. Klávesové zkratky</a></li>
+  <li><a href="#k14">14. Řešení potíží</a></li>
+  <li><a href="#k15">15. Známá omezení</a></li>
+  <li><a href="#k16">16. Licence a soukromí</a></li>
+</ol>
+
+<h3 id="k1">1. Co aplikace umí</h3>
+<p><b>CAD prohlížeč</b> slouží k rychlému prohlížení technických výkresů ve formátech <b>DWG</b> a <b>DXF</b>
+(AutoCAD, BricsCAD, ZWCAD, progeCAD, LibreCAD a další). Výkresy <b>pouze zobrazuje</b> – nic v nich nemění
+a nikam je neodesílá. Hodí se tam, kde potřebujete výkres rychle otevřít, najít v něm text, schovat
+nepotřebné hladiny, vytisknout ho nebo uložit jako PDF.</p>
+<ul>
+  <li>DWG ve verzích <b>R13 až AutoCAD 2018 a novější</b>, DXF ve všech verzích (textové i binární).</li>
+  <li>Model i rozvržení (listy) s výřezy, barvy, typy a tloušťky čar, šrafy, kóty, bloky a atributy.</li>
+  <li>České texty včetně starších výkresů v kódové stránce Windows-1250.</li>
+  <li>Panel hladin, vyhledávání textu, seznam naposledy otevřených výkresů s náhledy.</li>
+  <li>Export do <b>PDF</b> (vektorově), <b>PNG</b>, <b>JPG</b> a <b>GIF</b>, tisk na formáty A4 až A0.</li>
+  <li>Ovládání myší, klávesnicí i prsty; světlé a tmavé pozadí; režim celé obrazovky.</li>
+</ul>
+<p>Aplikace je zdarma a její zdrojový kód je veřejný (licence GNU GPL). Funguje bez připojení k internetu
+(kromě webové verze, kterou je potřeba jednou načíst).</p>
+</section>
+
+<section class="chapter">
+<h2 id="k2">2. Instalace</h2>
+<p>Všechny verze najdete na stránce <a href="https://cad.lpen.cz">cad.lpen.cz</a> v části „Stáhnout“.</p>
+<table>
+  <tr><th>Soubor</th><th>Pro koho</th></tr>
+  <tr><td><b>Instalátor EXE</b> (…-windows-x64-setup.exe)</td><td>Doporučeno pro Windows 10/11. Nainstaluje aplikaci do nabídky Start a zaregistruje
+    přípony <b>.dwg</b> a <b>.dxf</b> – výkresy pak otevřete dvojklikem.</td></tr>
+  <tr><td><b>Instalátor MSI</b> (…-windows-x64.msi)</td><td>Totéž ve formátu MSI – vhodné pro hromadnou instalaci ve firmě.</td></tr>
+  <tr><td><b>Přenosná verze ZIP</b> (…-portable.zip)</td><td>Bez instalace: ZIP rozbalte (např. na flash disk) a spusťte <code>cad-prohlizec.exe</code>.
+    Nezaregistruje přípony – výkresy otevírejte tlačítkem Otevřít nebo přetažením.</td></tr>
+  <tr><td><b>Android</b> (…-android.apk)</td><td>Telefony a tablety s Androidem 7 a novějším (64bitový ARM – všechny současné přístroje).</td></tr>
+  <tr><td><b>Webová verze</b></td><td>Bez instalace v prohlížeči (Chrome, Edge, Firefox, Safari) – tlačítko „Spustit v prohlížeči“.</td></tr>
+</table>
+
+<h3>Windows</h3>
+<ol>
+  <li>Stáhněte instalátor EXE a spusťte ho.</li>
+  <li>Instalátor není podepsán placeným certifikátem, proto Windows může zobrazit modré okno
+    <span class="ui">Systém Windows ochránil váš počítač</span>. Klikněte na <span class="ui">Další informace</span>
+    a potom na <span class="ui">Přesto spustit</span>.</li>
+  <li>Projděte průvodce instalací. Aplikace se objeví v nabídce Start jako <b>CAD prohlížeč</b>.</li>
+</ol>
+<p>Aplikace potřebuje součást <b>Microsoft WebView2</b>, která je ve Windows 10 a 11 předinstalovaná
+(pokud chybí, instalátor ji doplní). Odinstalace: <span class="ui">Nastavení → Aplikace → Nainstalované aplikace →
+CAD prohlížeč → Odinstalovat</span>.</p>
+<div class="tip"><b>Kontrola stažených souborů</b>Na webu je soubor <code>SHA256SUMS.txt</code> s kontrolními součty.
+V PowerShellu ověříte soubor příkazem <code>Get-FileHash &lt;soubor&gt;</code> – výsledek se musí shodovat.</div>
+
+<h3>Android</h3>
+<ol>
+  <li>V telefonu otevřete <a href="https://cad.lpen.cz">cad.lpen.cz</a> a stáhněte soubor APK.</li>
+  <li>Otevřete stažený soubor (z oznámení nebo ze složky <span class="ui">Stažené</span>).</li>
+  <li>Telefon se zeptá, zda povolit instalaci z tohoto zdroje – povolte ji pro prohlížeč nebo správce souborů
+    (<span class="ui">Nastavení → Instalovat neznámé aplikace</span>).</li>
+  <li>Potvrďte <span class="ui">Instalovat</span>. Pokud Google Play Protect upozorní na neznámou aplikaci, zvolte
+    <span class="ui">Další podrobnosti → Přesto nainstalovat</span>.</li>
+</ol>
+<p>Novou verzi nainstalujete stejným postupem přes tu starou – nastavení i seznam nedávných výkresů zůstanou.</p>
+
+<h3>Webová verze</h3>
+<p>Na <a href="https://cad.lpen.cz">cad.lpen.cz</a> klikněte na <span class="ui">Spustit v prohlížeči</span>. Výkres se
+zpracovává přímo ve vašem počítači – <b>na server se nic neodesílá</b>.</p>
+</section>
+
+<section class="chapter">
+<h2 id="k3">3. Otevření výkresu</h2>
+<p>Po spuštění se zobrazí <b>úvodní obrazovka</b> s tlačítkem pro otevření souboru, seznamem naposledy otevřených
+výkresů a ukázkovými výkresy, na kterých si můžete aplikaci vyzkoušet.</p>
+<figure><img src="img/01-uvod.png" alt=""><figcaption>Úvodní obrazovka</figcaption></figure>
+
+<h3>Způsoby otevření</h3>
+<ul>
+  <li><span class="ui">Otevřít soubor…</span> na úvodní obrazovce, tlačítko <span class="ui">Otevřít</span> v liště nebo <kbd>Ctrl</kbd>+<kbd>O</kbd>.</li>
+  <li><b>Přetažení</b> souboru z Průzkumníka do okna aplikace (okno se při tom zvýrazní).</li>
+  <li><b>Dvojklik</b> na soubor .dwg/.dxf v Průzkumníku (po instalaci EXE/MSI). Pokud už aplikace běží,
+    výkres se otevře v jejím okně – nespustí se druhá kopie.</li>
+  <li>Pravým tlačítkem na soubor → <span class="ui">Otevřít v programu → CAD prohlížeč</span>.</li>
+  <li><b>Android:</b> tlačítko Otevřít (systémový výběr souborů – i z Disku Google, OneDrive apod.),
+    nebo z jiné aplikace (e-mail, správce souborů, WhatsApp…) volbou <span class="ui">Otevřít v…</span> či <span class="ui">Sdílet</span> → CAD prohlížeč.</li>
+</ul>
+<p>Během načítání se zobrazuje průběh (čtení, převod DWG, zpracování, příprava geometrie). Velký výkres DWG
+(kolem 10 MB) se může načítat několik sekund; při prvním otevření DWG se navíc načte převodní knihovna.</p>
+
+<h3>Nedávné výkresy</h3>
+<p>Aplikace si pamatuje posledních <b>15</b> otevřených výkresů včetně náhledu, složky, velikosti a času otevření.
+Najdete je na úvodní obrazovce a pod tlačítkem s hodinami v liště.</p>
+<figure class="half"><img src="img/05-nedavne.png" alt=""><figcaption>Nabídka nedávných výkresů v liště</figcaption></figure>
+<ul>
+  <li>Klepnutím na položku výkres znovu otevřete.</li>
+  <li>Křížkem položku odeberete ze seznamu (soubor na disku zůstane). Odebrání lze ihned <span class="ui">Vrátit</span>.</li>
+  <li><span class="ui">Vymazat seznam</span> odstraní všechny položky.</li>
+  <li>Pokud byl soubor mezitím přesunut, smazán nebo je odpojený disk, aplikace to oznámí a nabídne odebrání ze seznamu.</li>
+</ul>
+<div class="tip"><b>Webová verze</b>Prohlížeč z bezpečnostních důvodů nedovolí znovu otevřít soubor z disku bez vašeho výběru,
+proto se do seznamu nedávných ukládají jen ukázkové výkresy.</div>
+</section>
+
+<section class="chapter">
+<h2 id="k4">4. Hlavní okno</h2>
+<figure><img src="img/02-vykres.png" alt=""><figcaption>Otevřený výkres s panelem hladin</figcaption></figure>
+<ul>
+  <li><b>Lišta nástrojů</b> nahoře – příkazy popsané v tabulce níže. Po najetí myší se zobrazí popisek s klávesovou zkratkou.</li>
+  <li><b>Panel hladin</b> vlevo (kapitola 7) a <b>panel hledání</b> vpravo (kapitola 8).</li>
+  <li><b>Kreslicí plocha</b> uprostřed.</li>
+  <li><b>Záložky</b> dole: Model a jednotlivá rozvržení (kapitola 6).</li>
+  <li><b>Stavový řádek</b>: souřadnice kurzoru ve výkresu a jednotky, název souboru, počet objektů a aktuální rozvržení.</li>
+</ul>
+
+<h3>Tlačítka lišty</h3>
+<table>
+  <tr><th></th><th>Tlačítko</th><th>Co dělá</th></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"></path></svg></td><td>Otevřít</td><td>Otevře výkres z disku (<kbd>Ctrl</kbd>+<kbd>O</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></td><td>Nedávné</td><td>Seznam naposledy otevřených výkresů.</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg></td><td>Hladiny</td><td>Otevře nebo zavře panel hladin (<kbd>Ctrl</kbd>+<kbd>L</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg></td><td>Hledat</td><td>Hledání textu ve výkresu (<kbd>Ctrl</kbd>+<kbd>F</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="11" x2="11" y1="8" y2="14"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg></td><td>Přiblížit</td><td>Přiblíží pohled (<kbd>+</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line><line x1="8" x2="14" y1="11" y2="11"></line></svg></td><td>Oddálit</td><td>Oddálí pohled (<kbd>−</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></svg></td><td>Zoom na vše</td><td>Zobrazí celý výkres nebo celý list (<kbd>F</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3a2 2 0 0 0-2 2"></path><path d="M19 3a2 2 0 0 1 2 2"></path><path d="M21 19a2 2 0 0 1-2 2"></path><path d="M5 21a2 2 0 0 1-2-2"></path><path d="M9 3h1"></path><path d="M9 21h1"></path><path d="M14 3h1"></path><path d="M14 21h1"></path><path d="M3 9v1"></path><path d="M21 9v1"></path><path d="M3 14v1"></path><path d="M21 14v1"></path></svg></td><td>Zoom oknem</td><td>Po zapnutí táhněte obdélník kolem oblasti, kterou chcete přiblížit.</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><rect width="10" height="8" x="7" y="8" rx="1"></rect></svg></td><td>Celá obrazovka</td><td>Skryje lištu a panely, výkres zabere celou obrazovku (<kbd>F11</kbd>).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg></td><td>Export</td><td>Uloží výkres jako PDF nebo obrázek (kapitola 10).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg></td><td>Tisk</td><td>Vytiskne výkres (<kbd>Ctrl</kbd>+<kbd>P</kbd>, kapitola 11).</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8"></path><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg></td><td>Tloušťky čar</td><td>Zapne či vypne zobrazení tlouštěk čar podle výkresu.</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2"></path><path d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"></path><path d="M16 12a4 4 0 0 0-4-4"></path><path d="m19 5-1.256 1.256"></path><path d="M20 12h2"></path></svg></td><td>Pozadí</td><td>Přepíná tmavé a světlé pozadí výkresu.</td></tr>
+  <tr><td class="ic"><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg></td><td>O aplikaci</td><td>Verze, datum sestavení, licence a použité knihovny.</td></tr>
+</table>
+<p>Na úzkém displeji (telefon) jsou méně používané příkazy schované v nabídce <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg> – viz kapitola 12.</p>
+</section>
+
+<section class="chapter">
+<h2 id="k5">5. Pohyb ve výkresu</h2>
+<table>
+  <tr><th>Akce</th><th>Myš a klávesnice</th><th>Dotykový displej</th></tr>
+  <tr><td>Přiblížit / oddálit</td><td>kolečko myši (přibližuje ke kurzoru), <kbd>+</kbd> / <kbd>−</kbd>; na touchpadu dvěma prsty se stisknutým <kbd>Ctrl</kbd> jemněji</td><td>roztažení / sevření dvěma prsty</td></tr>
+  <tr><td>Posun</td><td>tažení levým nebo prostředním tlačítkem</td><td>tažení jedním prstem</td></tr>
+  <tr><td>Zoom na vše</td><td><kbd>F</kbd>, dvojklik prostředním tlačítkem (kolečkem)</td><td>tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></svg></td></tr>
+  <tr><td>Přiblížit místo</td><td>kolečkem na daném místě</td><td>dvojité klepnutí jedním prstem</td></tr>
+  <tr><td>Oddálit</td><td>kolečkem</td><td>dvojité klepnutí dvěma prsty</td></tr>
+  <tr><td>Zoom oknem</td><td>tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3a2 2 0 0 0-2 2"></path><path d="M19 3a2 2 0 0 1 2 2"></path><path d="M21 19a2 2 0 0 1-2 2"></path><path d="M5 21a2 2 0 0 1-2-2"></path><path d="M9 3h1"></path><path d="M9 21h1"></path><path d="M14 3h1"></path><path d="M14 21h1"></path><path d="M3 9v1"></path><path d="M21 9v1"></path><path d="M3 14v1"></path><path d="M21 14v1"></path></svg>, pak tažení obdélníku; <kbd>Esc</kbd> zruší</td><td>totéž prstem; přiložení druhého prstu výběr zruší</td></tr>
+</table>
+<p>Souřadnice pod kurzorem se zobrazují ve stavovém řádku v jednotkách výkresu (mm, m…), pokud je výkres uvádí.
+Souřadnice odpovídají výkresu – u map v S-JTSK tedy uvidíte skutečné souřadnice.</p>
+
+<h2 id="k6" style="margin-top:22pt">6. Model a rozvržení</h2>
+<p>Výkres má obvykle <b>model</b> (vlastní kresba ve skutečných rozměrech) a jedno či více <b>rozvržení</b>
+(listů pro tisk s rámečkem, razítkem a výřezy do modelu). Mezi nimi přepínáte záložkami pod výkresem.</p>
+<figure><img src="img/04-rozvrzeni.png" alt=""><figcaption>Rozvržení „Výkres A3“ – list papíru s výřezem do modelu a razítkem</figcaption></figure>
+<p>V rozvržení se zobrazuje bílý list papíru a ve výřezech je model oříznutý přesně jako v CAD programu, včetně hladin
+zmrazených jen v daném výřezu. Zoom na vše v rozvržení zobrazí celý list.</p>
+</section>
+
+<section class="chapter">
+<h2 id="k7">7. Hladiny</h2>
+<p>Panel hladin otevřete tlačítkem <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg> nebo <kbd>Ctrl</kbd>+<kbd>L</kbd>. V záhlaví vidíte, kolik hladin je
+viditelných (např. „12 z 14 viditelných“).</p>
+<div class="row">
+  <div>
+    <ul>
+      <li>Každý řádek ukazuje <b>oko</b> (viditelnost), <b>barvu</b> hladiny, <b>název</b> a <b>počet objektů</b>.</li>
+      <li><b>Klepnutím na řádek</b> hladinu skryjete nebo zobrazíte. Změna je okamžitá i u velkých výkresů.</li>
+      <li>Tlačítko s terčem <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path></svg> na konci řádku (zobrazí se po najetí myší) ponechá
+        <b>jen tuto hladinu</b> a ostatní skryje.</li>
+      <li><span class="ui">Zobrazit vše</span> / <span class="ui">Skrýt vše</span> přepne všechny hladiny najednou.</li>
+      <li>Pole <span class="ui">Hledat hladinu…</span> filtruje seznam podle názvu (bez ohledu na diakritiku a velikost písmen).
+        Tlačítka se pak změní na <span class="ui">Zobrazit nalezené</span> / <span class="ui">Skrýt nalezené</span>.</li>
+      <li>Hladiny, které jsou ve výkresu <b>vypnuté</b> nebo <b>zmrazené</b> (ikona sněhové vločky), jsou po otevření skryté –
+        stejně jako v CAD programu. Můžete je ale zobrazit.</li>
+      <li>Skrytí hladiny bloku skryje i celý jeho obsah.</li>
+    </ul>
+  </div>
+</div>
+<div class="tip"><b>Hladiny se exportují a tisknou tak, jak je vidíte.</b> Chcete-li vytisknout výkres bez kót nebo
+bez pomocných čar, nejprve příslušné hladiny skryjte.</div>
+<p>Panel zavřete křížkem nebo znovu <kbd>Ctrl</kbd>+<kbd>L</kbd>. Na počítači si aplikace pamatuje, zda byl panel otevřený.
+V telefonu se panel vysouvá zleva přes výkres a zavře se klepnutím vedle něj.</p>
+
+</section>
+
+<section class="chapter">
+<h2 id="k8">8. Hledání textu</h2>
+<p>Tlačítkem <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg> nebo <kbd>Ctrl</kbd>+<kbd>F</kbd> otevřete panel hledání a napíšete hledaný text.
+Hledá se v textech, odstavcích, atributech bloků, kótách, odkazech a názvech bloků – i v textech vnořených
+v blocích a v rozvrženích.</p>
+<figure><img src="img/03-hledani.png" alt=""><figcaption>Výsledky hledání seskupené podle rozvržení; vybraný nález je zvětšený a zvýrazněný</figcaption></figure>
+<ul>
+  <li>Ve výchozím stavu se <b>nerozlišují velká a malá písmena ani diakritika</b> – „cerpadlo“ najde „Čerpadlo“.</li>
+  <li>Volba <span class="ui">Aa</span> hledá přesnou shodu (písmena i diakritika), <span class="ui">Slovo</span> jen celá slova.</li>
+  <li>Klepnutím na výsledek se pohled přiblíží na nalezený text (v případě potřeby se přepne rozvržení).
+    Všechny nálezy jsou ve výkresu zvýrazněné, aktivní výrazněji.</li>
+  <li>Mezi nálezy přecházíte <kbd>Enter</kbd> / <kbd>Shift</kbd>+<kbd>Enter</kbd>, <kbd>F3</kbd> / <kbd>Shift</kbd>+<kbd>F3</kbd>,
+    šipkami v panelu nebo šipkami nahoře.</li>
+  <li>Nález na skryté hladině je označený; po jeho výběru se hladina zobrazí.</li>
+</ul>
+<p>Hledání zavřete křížkem nebo <kbd>Esc</kbd>.</p>
+</section>
+
+<section class="chapter">
+<h2 id="k9">9. Vzhled a celá obrazovka</h2>
+<h3>Pozadí</h3>
+<p>Tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v2"></path><path d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"></path><path d="M16 12a4 4 0 0 0-4-4"></path><path d="m19 5-1.256 1.256"></path><path d="M20 12h2"></path></svg> přepíná tmavé a světlé pozadí. Výchozí pozadí odpovídá motivu
+systému. Bílé čáry (barva 7 v AutoCADu) se na světlém pozadí automaticky kreslí černě a naopak.</p>
+<figure class="half"><img src="img/09-tmave.png" alt=""><figcaption>Tmavé pozadí</figcaption></figure>
+<h3>Tloušťky čar</h3>
+<p>Tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8"></path><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path></svg> zapíná zobrazení tlouštěk čar podle výkresu. Vypnutí se hodí u hustých výkresů,
+kde silné čáry splývají.</p>
+<h3>Celá obrazovka</h3>
+<p><svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><rect width="10" height="8" x="7" y="8" rx="1"></rect></svg> nebo <kbd>F11</kbd> skryje lištu, panely i stavový řádek. Zůstanou jen dvě plovoucí tlačítka
+vpravo nahoře – <b>Zoom na vše</b> a <b>Ukončit celou obrazovku</b>. Celou obrazovku ukončíte také klávesou <kbd>Esc</kbd>.
+V telefonu se skryjí i systémové lišty Androidu; přejetím prstem od okraje displeje se dočasně ukážou.</p>
+</section>
+
+<section class="chapter">
+<h2 id="k10">10. Export do PDF a obrázků</h2>
+<p>Tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg> otevře dialog exportu. Exportuje se <b>aktuální záložka</b> (model nebo rozvržení)
+s <b>hladinami, které jsou právě zobrazené</b>.</p>
+<figure class="half"><img src="img/06-export.png" alt=""><figcaption>Dialog exportu</figcaption></figure>
+<table>
+  <tr><th>Volba</th><th>Význam</th></tr>
+  <tr><td>Formát</td><td><b>PDF</b> – vektorový, ostrý při jakémkoli přiblížení, vhodný k tisku a archivaci.
+    <b>PNG</b> – obrázek bez ztráty kvality. <b>JPG</b> – menší soubor. <b>GIF</b> – 256 barev, nejvýše 4000 px.</td></tr>
+  <tr><td>Rozsah</td><td><span class="ui">Celý výkres</span> (u rozvržení <span class="ui">Celý list</span>) nebo <span class="ui">Aktuální pohled</span> – přesně to, co vidíte na obrazovce.</td></tr>
+  <tr><td>Papír (PDF)</td><td>A4 až A0; výkres se vycentruje s okrajem 10 mm. U rozvržení navíc <span class="ui">Podle rozvržení (1:1)</span> –
+    stránka má přesně velikost listu z výkresu a měřítko odpovídá.</td></tr>
+  <tr><td>Orientace (PDF)</td><td>Automaticky (podle tvaru výkresu), na výšku, na šířku.</td></tr>
+  <tr><td>Rozlišení (obrázky)</td><td>Delší strana 1920, 4000 nebo 8000 pixelů.</td></tr>
+  <tr><td>Pozadí (obrázky)</td><td>Bílé, nebo tmavé jako na obrazovce. PDF má vždy bílý papír.</td></tr>
+  <tr><td>Barvy</td><td>Barevně, nebo Černobíle (vše černě – vhodné pro tisk a kopírování).</td></tr>
+  <tr><td>Tloušťky čar</td><td>Zda použít tloušťky čar z výkresu (v PDF ve skutečných milimetrech).</td></tr>
+</table>
+<p>Po klepnutí na <span class="ui">Exportovat</span> se zobrazí průběh a potom dialog <b>Uložit jako</b>. Ve Windows je předvolená
+složka, ve které je výkres; v Androidu se otevře systémový dialog pro uložení (např. do složky Stažené nebo na Disk Google);
+ve webové verzi se soubor stáhne. Název souboru se nabídne podle výkresu a rozvržení. Dialog si pamatuje poslední volby.</p>
+<div class="tip"><b>Rychlost</b>Export běží na pozadí – i výkres s desítkami tisíc objektů se do PDF uloží zhruba za sekundu.</div>
+</section>
+
+<section class="chapter">
+<h2 id="k11">11. Tisk</h2>
+<p>Tlačítko <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"></path><rect x="6" y="14" width="12" height="8" rx="1"></rect></svg> nebo <kbd>Ctrl</kbd>+<kbd>P</kbd> otevře dialog tisku. Volby jsou stejné jako u exportu PDF:
+rozsah, papír A4–A0 (u rozvržení i <span class="ui">Podle rozvržení (1:1)</span>), orientace, barevně/černobíle a tloušťky čar.</p>
+<figure class="half"><img src="img/07-tisk.png" alt=""><figcaption>Dialog tisku</figcaption></figure>
+<p>Po klepnutí na <span class="ui">Tisknout</span> se výkres připraví a otevře se <b>systémový dialog tisku</b>, kde zvolíte tiskárnu,
+počet kopií a případně si prohlédnete náhled.</p>
+<ul>
+  <li>Ve formátu papíru v dialogu tiskárny zvolte stejný formát jako v aplikaci a měřítko <b>100 %</b> (ne „Přizpůsobit“),
+    jinak nebude sedět měřítko listu 1:1.</li>
+  <li><b>Windows a web</b> tisknou výkres jako obrázek v rozlišení 200 DPI. Pro nejvyšší kvalitu velkých formátů (A1, A0)
+    raději exportujte PDF a vytiskněte ho z prohlížeče PDF.</li>
+  <li><b>Android</b> předá tiskárně vektorové PDF. V systémovém dialogu můžete zvolit i <span class="ui">Uložit jako PDF</span>.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<h2 id="k12">12. Aplikace v telefonu</h2>
+<p>V telefonu je rozhraní přizpůsobené úzkému displeji. V liště zůstanou jen hlavní tlačítka – Otevřít, Nedávné, Hladiny,
+Hledat a Zoom na vše. Ostatní příkazy jsou v nabídce <svg class="i" width="1em" height="1em" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg> vpravo nahoře.</p>
+<div class="row">
+  <figure class="phone"><img src="img/11-mobil-vykres.png" alt=""><figcaption>Výkres v telefonu</figcaption></figure>
+  <figure class="phone"><img src="img/12-mobil-menu.png" alt=""><figcaption>Nabídka „Další“</figcaption></figure>
+  <figure class="phone"><img src="img/10-mobil-uvod.png" alt=""><figcaption>Úvodní obrazovka s nedávnými výkresy</figcaption></figure>
+</div>
+<ul>
+  <li><b>Popisky tlačítek:</b> podržte prst na tlačítku – zobrazí se jeho popis a tlačítko se přitom nespustí.</li>
+  <li>Panel hladin se vysouvá zleva, hledání se zobrazí jako horní list přes výkres.</li>
+  <li>Výkresy otevřené tlačítkem Otevřít si aplikace pamatuje i po restartu telefonu (trvalé oprávnění k souboru).
+    Soubor otevřený z jiné aplikace přes „Otevřít v…“ nebo „Sdílet“ takové oprávnění obvykle nemá – po restartu
+    ho bude potřeba otevřít znovu.</li>
+  <li>Odebráním výkresu ze seznamu nedávných aplikace přístup k souboru uvolní.</li>
+</ul>
+</section>
+
+<section class="chapter">
+<h2 id="k13">13. Klávesové zkratky</h2>
+<table>
+  <tr><th style="width:38%">Zkratka</th><th>Akce</th></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>O</kbd></td><td>Otevřít výkres</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>L</kbd></td><td>Panel hladin</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Hledat text</td></tr>
+  <tr><td><kbd>Enter</kbd> / <kbd>Shift</kbd>+<kbd>Enter</kbd>, <kbd>F3</kbd> / <kbd>Shift</kbd>+<kbd>F3</kbd></td><td>Další / předchozí nález</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>P</kbd></td><td>Tisk</td></tr>
+  <tr><td><kbd>+</kbd> / <kbd>−</kbd></td><td>Přiblížit / oddálit</td></tr>
+  <tr><td><kbd>F</kbd></td><td>Zoom na vše</td></tr>
+  <tr><td><kbd>F11</kbd></td><td>Celá obrazovka</td></tr>
+  <tr><td><kbd>Esc</kbd></td><td>Zavřít nabídku, dialog, hledání, zoom oknem nebo celou obrazovku</td></tr>
+</table>
+
+<h2 id="k14" style="margin-top:22pt">14. Řešení potíží</h2>
+<table>
+  <tr><th style="width:38%">Hlášení / potíž</th><th>Co dělat</th></tr>
+  <tr><td>Tato verze DWG není podporována</td><td>Výkres je ve verzi R12 nebo starší. V CAD programu ho uložte jako DXF nebo jako novější DWG.</td></tr>
+  <tr><td>Soubor je poškozený nebo neúplný</td><td>Soubor se nepodařilo přečíst – zkuste ho znovu stáhnout nebo uložit z CAD programu. U DWG pomůže uložení do DXF.</td></tr>
+  <tr><td>Soubor není výkres DXF ani DWG</td><td>Soubor má jiný formát (např. PDF, DWF, DGN) – ty aplikace neotevírá.</td></tr>
+  <tr><td>Soubor je příliš velký pro dostupnou paměť</td><td>Zavřete ostatní aplikace; v telefonu zkuste výkres otevřít na počítači.</td></tr>
+  <tr><td>Soubor už na původním místě není</td><td>Byl přesunut, přejmenován či smazán, nebo je odpojený disk/síťová složka. Otevřete ho znovu z nového umístění.</td></tr>
+  <tr><td>K souboru nemáte přístup (Android)</td><td>Oprávnění k souboru bylo zrušeno – otevřete ho znovu tlačítkem Otevřít.</td></tr>
+  <tr><td>Některé objekty nejsou podporovány</td><td>Výkres obsahuje objekty, které aplikace nekreslí (3D tělesa, OLE, rastrové obrázky…). Zbytek výkresu je zobrazen správně.</td></tr>
+  <tr><td>Texty vypadají jinak než v CAD programu</td><td>Aplikace kreslí všechny texty jednotným čárovým písmem (náhrada písem SHX a TrueType). Obsah textu je stejný.</td></tr>
+  <tr><td>Výkres je prázdný nebo jen malý bod</td><td>Stiskněte <kbd>F</kbd> (Zoom na vše); zkontrolujte, zda nejsou skryté hladiny, a vyzkoušejte jiné rozvržení.</td></tr>
+  <tr><td>Windows hlásí „neznámý vydavatel“</td><td>Instalátor není podepsaný placeným certifikátem. Pokračujte přes <span class="ui">Další informace → Přesto spustit</span>.</td></tr>
+  <tr><td>Telefon nenabízí aplikaci v „Otevřít v…“</td><td>Některé aplikace neznají typ DWG/DXF. Uložte soubor do telefonu a otevřete ho tlačítkem Otevřít v aplikaci.</td></tr>
+</table>
+</section>
+
+<section class="chapter">
+<h2 id="k15">15. Známá omezení</h2>
+<ul>
+  <li>Aplikace výkresy pouze zobrazuje – nelze kreslit, měřit ani upravovat.</li>
+  <li>DWG se čte knihovnou GNU LibreDWG: verze R13 až 2018+. Dynamické bloky se zobrazí ve výchozím stavu.</li>
+  <li>Formátování uvnitř víceřádkových textů (různé barvy, písma a výšky v jednom textu) se nezobrazuje.</li>
+  <li>3D tělesa, OLE objekty a maskování (WIPEOUT) se nezobrazují; rastrové obrázky jsou vyznačeny jen rámečkem.
+    3D pohledy se kreslí jako půdorys.</li>
+  <li>Nepravoúhlé ořezy výřezů v rozvržení se kreslí jako obdélník.</li>
+  <li>Texty v exportovaném PDF jsou nakreslené čarami – v PDF je nelze vyhledat ani kopírovat.</li>
+  <li>Externí reference (XREF) se nenačítají.</li>
+</ul>
+
+<h2 id="k16" style="margin-top:22pt">16. Licence a soukromí</h2>
+<p>CAD prohlížeč je svobodný software šířený pod licencí <b>GNU General Public License verze 3</b> nebo novější.
+Můžete ho zdarma používat (i komerčně), šířit a upravovat. Program je poskytován bez jakékoli záruky.
+Přehled použitých knihoven a jejich licencí najdete v okně <span class="ui">O aplikaci</span>.</p>
+<figure class="half"><img src="img/08-o-aplikaci.png" alt=""><figcaption>Okno O aplikaci s verzí a datem sestavení</figcaption></figure>
+<p><b>Soukromí:</b> aplikace neobsahuje reklamy ani sledování a výkresy nikam neodesílá – vše se zpracovává ve vašem
+zařízení. Seznam nedávných výkresů a nastavení se ukládají jen lokálně.</p>
+<p>Ke stažení a další informace: <a href="https://cad.lpen.cz">cad.lpen.cz</a><br>
+Zdrojový kód a hlášení chyb: <a href="https://github.com/lpencz/cad-prohlizec">github.com/lpencz/cad-prohlizec</a></p>
+</section>
+
+</body>
+</html>

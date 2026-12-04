@@ -160,9 +160,13 @@ Testy DWG (`tests/dwg.test.ts`) načtou všechny soubory `*.dwg` ze složky `tes
 Vlastní výkresy sem můžete nakopírovat – `testdata/*.dwg` je v `.gitignore`, takže se neveřejné výkresy
 nedostanou do repozitáře. Bez nich se testy skutečných DWG přeskočí (chybové stavy se testují vždy).
 
-## Architektura
+## Dokumentace
 
-Viz [docs/ARCHITEKTURA.md](docs/ARCHITEKTURA.md).
+- [Uživatelská příručka (PDF)](docs/manual/CAD-prohlizec-manual.pdf) – instalace a ovládání pro uživatele.
+- [Vývojářská dokumentace](docs/VYVOJARSKA-DOKUMENTACE.md) – podrobný popis aplikace pro její znovuvytvoření
+  a další vývoj (zadání, moduly, rozhraní, postup, úskalí).
+- [Architektura](docs/ARCHITEKTURA.md) – stručný přehled vrstev a klíčových rozhodnutí.
+- [Sestavení](BUILD.md) – instalátory Windows, APK pro Android, webové stránky.
 
 ## Známá omezení
 
