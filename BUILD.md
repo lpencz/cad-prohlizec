@@ -126,9 +126,9 @@ Vývoj s automatickým obnovováním na připojeném telefonu: `npx tauri androi
 
    Výstupy: `app/build/outputs/apk/universal/release/` a `app/build/outputs/bundle/universalRelease/`.
 
-Před zveřejněním změňte identifikátor aplikace `cz.example.cadprohlizec` v `src-tauri/tauri.conf.json`
-na vlastní (po prvním vydání už ho měnit nelze) a vygenerujte projekt Android znovu, nebo identifikátor
-upravte i v `gen/android`.
+Identifikátor aplikace je `cz.lpen.cadprohlizec` (`src-tauri/tauri.conf.json`, v projektu Android
+`namespace` a `applicationId` v `app/build.gradle.kts` a balíček `MainActivity.kt`). Po prvním vydání
+APK se už nesmí měnit – Android by novou verzi považoval za jinou aplikaci.
 
 ## Webové stránky (cad.lpen.cz)
 

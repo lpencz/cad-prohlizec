@@ -3,7 +3,7 @@
   "productName": "CAD prohlížeč",
   "mainBinaryName": "cad-prohlizec",
   "version": "0.1.0",
-  "identifier": "cz.example.cadprohlizec",
+  "identifier": "cz.lpen.cadprohlizec",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",
