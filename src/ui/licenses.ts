@@ -11,8 +11,8 @@ declare const __BUILD_TIME__: string;
 export const APP_VERSION = __APP_VERSION__;
 /** Okamžik sestavení (ISO 8601, UTC). */
 export const BUILD_TIME = new Date(__BUILD_TIME__);
-/** Zástupná adresa repozitáře – nahraďte skutečnou. */
-export const SOURCE_URL = 'https://github.com/OWNER/cad-prohlizec';
+/** Repozitář se zdrojovým kódem. */
+export const SOURCE_URL = 'https://github.com/lpencz/cad-prohlizec';
 export const LICENSE_URL = 'https://www.gnu.org/licenses/gpl-3.0.html';
 
 export interface LibraryInfo {

@@ -4,6 +4,10 @@ Rychlý a jednoduchý open-source prohlížeč výkresů **DXF** a **DWG** pro *
 z jednoho sdíleného kódu. Výkresy pouze zobrazuje, needituje je.
 
 Licence: **GPL-3.0-or-later** (viz [LICENSE](LICENSE) a [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)).
+Vydavatel: [Lpen.cz](https://lpen.cz).
+
+**Stažení a webová verze:** [cad.lpen.cz](https://cad.lpen.cz) · **Zdrojový kód:**
+[github.com/lpencz/cad-prohlizec](https://github.com/lpencz/cad-prohlizec)
 
 ## Stav vývoje
 
