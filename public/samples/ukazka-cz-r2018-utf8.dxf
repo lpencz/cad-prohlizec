@@ -1,0 +1,3506 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1032
+  9
+$DWGCODEPAGE
+  3
+ANSI_1250
+  9
+$INSUNITS
+ 70
+4
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1
+  9
+$PDMODE
+ 70
+0
+  9
+$EXTMIN
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$EXTMAX
+ 10
+400
+ 20
+250
+ 30
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+ 70
+3
+  0
+LTYPE
+  5
+100
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CONTINUOUS
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+101
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+__ __ __
+ 72
+65
+ 73
+2
+ 40
+9
+ 49
+6
+ 74
+0
+ 49
+-3
+ 74
+0
+  0
+LTYPE
+  5
+102
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+____ _ ____ _
+ 72
+65
+ 73
+4
+ 40
+21
+ 49
+12
+ 74
+0
+ 49
+-3
+ 74
+0
+ 49
+3
+ 74
+0
+ 49
+-3
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+ 70
+14
+  0
+LAYER
+  5
+103
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+104
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Stěny
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+370
+50
+  0
+LAYER
+  5
+105
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Osy
+ 70
+0
+ 62
+1
+  6
+CENTER
+  0
+LAYER
+  5
+106
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Potrubí
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+370
+35
+  0
+LAYER
+  5
+107
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Skryté hrany
+ 70
+0
+ 62
+8
+  6
+DASHED
+  0
+LAYER
+  5
+108
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Texty
+ 70
+0
+ 62
+3
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+109
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Kóty
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10A
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Šrafy
+ 70
+0
+ 62
+9
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10B
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Zařízení
+ 70
+0
+ 62
+6
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10C
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Razítko
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10D
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Výřezy
+ 70
+0
+ 62
+4
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10E
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Vypnutá
+ 70
+0
+ 62
+-30
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+10F
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Zmrazená
+ 70
+1
+ 62
+140
+  6
+CONTINUOUS
+  0
+LAYER
+  5
+110
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Oranžová
+ 70
+0
+ 62
+30
+  6
+CONTINUOUS
+420
+16746496
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+ 70
+2
+  0
+STYLE
+  5
+111
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+STANDARD
+ 70
+0
+ 40
+0
+ 41
+1
+ 50
+0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+112
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+ISOCP
+ 70
+0
+ 40
+0
+ 41
+0.8
+ 50
+15
+ 71
+0
+ 42
+2.5
+  3
+isocp.shx
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+ 70
+3
+  0
+BLOCK_RECORD
+  5
+1F
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+  0
+BLOCK_RECORD
+  5
+1B
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+  0
+BLOCK_RECORD
+  5
+1C
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+113
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+114
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+115
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+116
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+117
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space0
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space0
+  1
+
+  0
+LWPOLYLINE
+  5
+118
+100
+AcDbEntity
+  8
+Razítko
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+297
+ 20
+0
+ 10
+297
+ 20
+210
+ 10
+0
+ 20
+210
+  0
+VIEWPORT
+  5
+119
+100
+AcDbEntity
+  8
+Výřezy
+100
+AcDbViewport
+ 10
+148.5
+ 20
+105
+ 30
+0
+ 40
+280
+ 41
+190
+ 68
+1
+ 69
+1
+ 12
+148.5
+ 22
+105
+ 17
+0
+ 27
+0
+ 37
+0
+ 16
+0
+ 26
+0
+ 36
+1
+ 45
+190
+ 51
+0
+ 90
+0
+  0
+VIEWPORT
+  5
+11A
+100
+AcDbEntity
+  8
+Výřezy
+100
+AcDbViewport
+ 10
+148.5
+ 20
+115
+ 30
+0
+ 40
+260
+ 41
+160
+ 68
+2
+ 69
+2
+ 12
+90
+ 22
+100
+ 17
+0
+ 27
+0
+ 37
+0
+ 16
+0
+ 26
+0
+ 36
+1
+ 45
+70
+ 51
+0
+ 90
+0
+  0
+TEXT
+  5
+11B
+100
+AcDbEntity
+  8
+Razítko
+100
+AcDbText
+ 10
+20
+ 20
+15
+ 30
+0
+ 40
+5
+  1
+DETAIL A – čerpací stanice 1:2
+100
+AcDbText
+  0
+ENDBLK
+  5
+11C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+11D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+CERPADLO
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+CERPADLO
+  1
+
+  0
+CIRCLE
+  5
+11E
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+5
+  0
+LWPOLYLINE
+  5
+11F
+100
+AcDbEntity
+  8
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-3
+ 20
+-4
+ 10
+3
+ 20
+-4
+ 10
+0
+ 20
+5
+  0
+LINE
+  5
+120
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7
+ 20
+0
+ 30
+0
+ 11
+-5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+121
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+0
+ 30
+0
+ 11
+7
+ 21
+0
+ 31
+0
+  0
+ATTDEF
+  5
+122
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-5
+ 20
+7
+ 30
+0
+ 40
+2.5
+  1
+P?
+100
+AcDbAttributeDefinition
+  3
+Označení čerpadla
+  2
+OZNACENI
+ 70
+0
+  0
+ATTDEF
+  5
+123
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-5
+ 20
+-9
+ 30
+0
+ 40
+1.8
+  1
+0 kW
+100
+AcDbAttributeDefinition
+  3
+Výkon
+  2
+VYKON
+ 70
+0
+  0
+ENDBLK
+  5
+124
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+125
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+VENTIL
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+VENTIL
+  1
+
+  0
+LWPOLYLINE
+  5
+126
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-4
+ 20
+-2.5
+ 10
+4
+ 20
+2.5
+ 10
+4
+ 20
+-2.5
+ 10
+-4
+ 20
+2.5
+  0
+LINE
+  5
+127
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbLine
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+0
+ 21
+5
+ 31
+0
+  0
+LINE
+  5
+128
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbLine
+ 10
+-2
+ 20
+5
+ 30
+0
+ 11
+2
+ 21
+5
+ 31
+0
+  0
+ENDBLK
+  5
+129
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+12A
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+SESTAVA
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+SESTAVA
+  1
+
+  0
+LWPOLYLINE
+  5
+12B
+100
+AcDbEntity
+  8
+Zařízení
+  6
+DASHED
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+-12
+ 20
+-14
+ 10
+40
+ 20
+-14
+ 10
+40
+ 20
+14
+ 10
+-12
+ 20
+14
+  0
+INSERT
+  5
+12C
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+ 66
+1
+  2
+CERPADLO
+ 10
+0
+ 20
+0
+ 30
+0
+  0
+ATTRIB
+  5
+12D
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+-5
+ 20
+7
+ 30
+0
+ 40
+2.5
+  1
+Čerpadlo oběhové
+100
+AcDbAttribute
+  2
+OZNACENI
+ 70
+0
+  0
+ATTRIB
+  5
+12E
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+-5
+ 20
+-9
+ 30
+0
+ 40
+1.8
+  1
+1,1 kW
+100
+AcDbAttribute
+  2
+VYKON
+ 70
+0
+  0
+SEQEND
+  8
+Zařízení
+  0
+LINE
+  5
+12F
+100
+AcDbEntity
+  8
+Potrubí
+100
+AcDbLine
+ 10
+7
+ 20
+0
+ 30
+0
+ 11
+20
+ 21
+0
+ 31
+0
+  0
+INSERT
+  5
+130
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+1
+100
+AcDbBlockReference
+  2
+VENTIL
+ 10
+24
+ 20
+0
+ 30
+0
+  0
+LINE
+  5
+131
+100
+AcDbEntity
+  8
+Potrubí
+100
+AcDbLine
+ 10
+28
+ 20
+0
+ 30
+0
+ 11
+38
+ 21
+0
+ 31
+0
+  0
+TEXT
+  5
+132
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+14
+ 20
+8
+ 30
+0
+ 40
+2
+  1
+Šoupátko DN100
+100
+AcDbText
+  0
+TEXT
+  5
+133
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+14
+ 20
+-11
+ 30
+0
+ 40
+1.8
+  1
+Zpětná klapka – vnořený text
+100
+AcDbText
+  0
+ENDBLK
+  5
+134
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+135
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*D1
+ 70
+1
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*D1
+  1
+
+  0
+LINE
+  5
+136
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbLine
+ 10
+20
+ 20
+20
+ 30
+0
+ 11
+20
+ 21
+-12
+ 31
+0
+  0
+LINE
+  5
+137
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbLine
+ 10
+380
+ 20
+20
+ 30
+0
+ 11
+380
+ 21
+-12
+ 31
+0
+  0
+LINE
+  5
+138
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbLine
+ 10
+20
+ 20
+-10
+ 30
+0
+ 11
+380
+ 21
+-10
+ 31
+0
+  0
+SOLID
+  5
+139
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbTrace
+ 10
+20
+ 20
+-10
+ 30
+0
+ 11
+25
+ 21
+-9
+ 31
+0
+ 12
+25
+ 22
+-11
+ 32
+0
+ 13
+25
+ 23
+-11
+ 33
+0
+  0
+SOLID
+  5
+13A
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbTrace
+ 10
+380
+ 20
+-10
+ 30
+0
+ 11
+375
+ 21
+-9
+ 31
+0
+ 12
+375
+ 22
+-11
+ 32
+0
+ 13
+375
+ 23
+-11
+ 33
+0
+  0
+MTEXT
+  5
+13B
+100
+AcDbEntity
+  8
+0
+ 62
+0
+100
+AcDbMText
+ 10
+200
+ 20
+-8
+ 30
+0
+ 40
+3.5
+ 71
+8
+ 72
+1
+  1
+360
+  0
+ENDBLK
+  5
+13C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+13D
+100
+AcDbEntity
+  8
+Stěny
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+400
+ 20
+0
+ 10
+400
+ 20
+250
+ 10
+0
+ 20
+250
+  0
+LWPOLYLINE
+  5
+13E
+100
+AcDbEntity
+  8
+Stěny
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+390
+ 20
+10
+ 10
+390
+ 20
+240
+ 10
+10
+ 20
+240
+  0
+LINE
+  5
+13F
+100
+AcDbEntity
+  8
+Stěny
+100
+AcDbLine
+ 10
+200
+ 20
+10
+ 30
+0
+ 11
+200
+ 21
+120
+ 31
+0
+  0
+LINE
+  5
+140
+100
+AcDbEntity
+  8
+Stěny
+100
+AcDbLine
+ 10
+200
+ 20
+150
+ 30
+0
+ 11
+200
+ 21
+240
+ 31
+0
+  0
+LWPOLYLINE
+  5
+141
+100
+AcDbEntity
+  8
+Stěny
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 43
+0.5
+ 10
+10
+ 20
+130
+ 10
+120
+ 20
+130
+ 10
+120
+ 20
+140
+ 10
+10
+ 20
+140
+  0
+LINE
+  5
+142
+100
+AcDbEntity
+  8
+Osy
+100
+AcDbLine
+ 10
+-10
+ 20
+125
+ 30
+0
+ 11
+410
+ 21
+125
+ 31
+0
+  0
+LINE
+  5
+143
+100
+AcDbEntity
+  8
+Osy
+100
+AcDbLine
+ 10
+100
+ 20
+-10
+ 30
+0
+ 11
+100
+ 21
+260
+ 31
+0
+  0
+LINE
+  5
+144
+100
+AcDbEntity
+  8
+Osy
+100
+AcDbLine
+ 10
+300
+ 20
+-10
+ 30
+0
+ 11
+300
+ 21
+260
+ 31
+0
+  0
+CIRCLE
+  5
+145
+100
+AcDbEntity
+  8
+Potrubí
+100
+AcDbCircle
+ 10
+300
+ 20
+190
+ 30
+0
+ 40
+30
+  0
+CIRCLE
+  5
+146
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+1
+100
+AcDbCircle
+ 10
+300
+ 20
+190
+ 30
+0
+ 40
+5
+  0
+ARC
+  5
+147
+100
+AcDbEntity
+  8
+Potrubí
+100
+AcDbCircle
+ 10
+300
+ 20
+190
+ 30
+0
+ 40
+40
+100
+AcDbArc
+ 50
+30
+ 51
+150
+  0
+ELLIPSE
+  5
+148
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+140
+100
+AcDbEllipse
+ 10
+300
+ 20
+60
+ 30
+0
+ 11
+40
+ 21
+10
+ 31
+0
+ 40
+0.5
+ 41
+0
+ 42
+6.283185307
+  0
+ELLIPSE
+  5
+149
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+30
+100
+AcDbEllipse
+ 10
+300
+ 20
+60
+ 30
+0
+ 11
+25
+ 21
+0
+ 31
+0
+ 40
+0.4
+ 41
+0
+ 42
+3.141592654
+  0
+SPLINE
+  5
+14A
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+6
+100
+AcDbSpline
+ 70
+8
+ 71
+3
+ 72
+10
+ 73
+6
+ 74
+0
+ 40
+0
+ 40
+0
+ 40
+0
+ 40
+0
+ 40
+1
+ 40
+2
+ 40
+3
+ 40
+3
+ 40
+3
+ 40
+3
+ 10
+220
+ 20
+30
+ 30
+0
+ 10
+240
+ 20
+90
+ 30
+0
+ 10
+270
+ 20
+20
+ 30
+0
+ 10
+320
+ 20
+100
+ 30
+0
+ 10
+360
+ 20
+40
+ 30
+0
+ 10
+380
+ 20
+110
+ 30
+0
+  0
+LWPOLYLINE
+  5
+14B
+100
+AcDbEntity
+  8
+Skryté hrany
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+220
+ 20
+140
+ 10
+260
+ 20
+140
+ 42
+1
+ 10
+260
+ 20
+170
+ 10
+220
+ 20
+170
+ 42
+-0.4
+  0
+HATCH
+  5
+14C
+100
+AcDbEntity
+  8
+Šrafy
+ 62
+253
+100
+AcDbHatch
+ 10
+0
+ 20
+0
+ 30
+0
+210
+0
+220
+0
+230
+1
+  2
+SOLID
+ 70
+1
+ 71
+0
+ 91
+2
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+4
+ 10
+20
+ 20
+20
+ 10
+90
+ 20
+20
+ 10
+90
+ 20
+70
+ 10
+20
+ 20
+70
+ 97
+0
+ 92
+16
+ 93
+1
+ 72
+2
+ 10
+55
+ 20
+45
+ 40
+12
+ 50
+0
+ 51
+360
+ 73
+1
+ 97
+0
+ 75
+0
+ 76
+1
+ 98
+0
+  0
+HATCH
+  5
+14D
+100
+AcDbEntity
+  8
+Šrafy
+100
+AcDbHatch
+ 10
+0
+ 20
+0
+ 30
+0
+210
+0
+220
+0
+230
+1
+  2
+ANSI31
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+4
+ 10
+20
+ 20
+80
+ 10
+90
+ 20
+80
+ 10
+90
+ 20
+120
+ 10
+20
+ 20
+120
+ 97
+0
+ 75
+0
+ 76
+1
+ 52
+0
+ 41
+1
+ 77
+0
+ 78
+1
+ 53
+45
+ 43
+0
+ 44
+0
+ 45
+-2.24506403
+ 46
+2.24506403
+ 79
+0
+ 98
+0
+  0
+HATCH
+  5
+14E
+100
+AcDbEntity
+  8
+Šrafy
+ 62
+30
+100
+AcDbHatch
+ 10
+0
+ 20
+0
+ 30
+0
+210
+0
+220
+0
+230
+1
+  2
+ANSI37
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+4
+ 10
+110
+ 20
+80
+ 10
+180
+ 20
+80
+ 10
+180
+ 20
+120
+ 10
+110
+ 20
+120
+ 97
+0
+ 75
+0
+ 76
+1
+ 52
+0
+ 41
+1
+ 77
+0
+ 78
+2
+ 53
+45
+ 43
+0
+ 44
+0
+ 45
+-2.24506403
+ 46
+2.24506403
+ 79
+0
+ 53
+135
+ 43
+0
+ 44
+0
+ 45
+-2.24506403
+ 46
+-2.24506403
+ 79
+0
+ 98
+0
+  0
+HATCH
+  5
+14F
+100
+AcDbEntity
+  8
+Šrafy
+ 62
+5
+100
+AcDbHatch
+ 10
+0
+ 20
+0
+ 30
+0
+210
+0
+220
+0
+230
+1
+  2
+DASH
+ 70
+0
+ 71
+0
+ 91
+1
+ 92
+3
+ 72
+0
+ 73
+1
+ 93
+4
+ 10
+110
+ 20
+20
+ 10
+180
+ 20
+20
+ 10
+180
+ 20
+70
+ 10
+110
+ 20
+70
+ 97
+0
+ 75
+0
+ 76
+1
+ 52
+0
+ 41
+1
+ 77
+0
+ 78
+1
+ 53
+0
+ 43
+0
+ 44
+0
+ 45
+1.5
+ 46
+3
+ 79
+2
+ 49
+4
+ 49
+-2
+ 98
+0
+  0
+SOLID
+  5
+150
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+4
+100
+AcDbTrace
+ 10
+130
+ 20
+150
+ 30
+0
+ 11
+170
+ 21
+150
+ 31
+0
+ 12
+130
+ 22
+180
+ 32
+0
+ 13
+170
+ 23
+180
+ 33
+0
+  0
+3DFACE
+  5
+151
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbFace
+ 10
+130
+ 20
+190
+ 30
+0
+ 11
+180
+ 21
+190
+ 31
+5
+ 12
+180
+ 22
+230
+ 32
+10
+ 13
+130
+ 23
+230
+ 33
+5
+  0
+POINT
+  5
+152
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+2
+100
+AcDbPoint
+ 10
+140
+ 20
+210
+ 30
+0
+  0
+POINT
+  5
+153
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+2
+100
+AcDbPoint
+ 10
+148
+ 20
+210
+ 30
+0
+  0
+POINT
+  5
+154
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+2
+100
+AcDbPoint
+ 10
+156
+ 20
+210
+ 30
+0
+  0
+POINT
+  5
+155
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+2
+100
+AcDbPoint
+ 10
+164
+ 20
+210
+ 30
+0
+  0
+POINT
+  5
+156
+100
+AcDbEntity
+  8
+Zařízení
+ 62
+2
+100
+AcDbPoint
+ 10
+172
+ 20
+210
+ 30
+0
+  0
+LINE
+  5
+157
+100
+AcDbEntity
+  8
+Oranžová
+370
+70
+420
+43775
+100
+AcDbLine
+ 10
+20
+ 20
+240
+ 30
+0
+ 11
+180
+ 21
+150
+ 31
+0
+  0
+TEXT
+  5
+158
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+20
+ 20
+225
+ 30
+0
+ 40
+6
+  1
+Čerpací stanice – půdorys
+100
+AcDbText
+  0
+TEXT
+  5
+159
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+20
+ 20
+215
+ 30
+0
+ 40
+3.5
+  1
+Příliš žluťoučký kůň úpěl ďábelské ódy
+100
+AcDbText
+  0
+TEXT
+  5
+15A
+100
+AcDbEntity
+  8
+Texty
+ 62
+1
+100
+AcDbText
+ 10
+20
+ 20
+208
+ 30
+0
+ 40
+3.5
+  1
+PŘÍLIŠ ŽLUŤOUČKÝ KŮŇ ÚPĚL ĎÁBELSKÉ ÓDY
+100
+AcDbText
+  0
+TEXT
+  5
+15B
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+100
+ 20
+195
+ 30
+0
+ 40
+3
+  1
+Střed (zarovnání na střed)
+ 72
+1
+ 11
+100
+ 21
+195
+ 31
+0
+100
+AcDbText
+  0
+TEXT
+  5
+15C
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+190
+ 20
+185
+ 30
+0
+ 40
+3
+  1
+Vpravo nahoře
+ 72
+2
+ 11
+190
+ 21
+185
+ 31
+0
+100
+AcDbText
+ 73
+3
+  0
+TEXT
+  5
+15D
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+60
+ 20
+150
+ 30
+0
+ 40
+3
+  1
+Potrubí %%c100 mm, sklon 2%%d, tol. %%p0,5
+ 50
+30
+  7
+ISOCP
+100
+AcDbText
+  0
+TEXT
+  5
+15E
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbText
+ 10
+30
+ 20
+160
+ 30
+0
+ 40
+2.5
+  1
+Text ve zkoseném stylu ISOCP
+  7
+ISOCP
+100
+AcDbText
+  0
+MTEXT
+  5
+15F
+100
+AcDbEntity
+  8
+Texty
+100
+AcDbMText
+ 10
+220
+ 20
+235
+ 30
+0
+ 40
+3
+ 41
+160
+ 71
+1
+ 72
+1
+  1
+{\fArial|b1|i0|c238|p34;Technická zpráva:}\PVíceřádkový text MTEXT se \C1;zalamováním\C256; a {\H1.5x;formátováním}. Obsahuje i zlomek \S1/2; a znak \U+00B0C.\PTřetí odstavec: čerpadlo, šoupě, kulový kohout.
+  0
+TEXT
+  5
+160
+100
+AcDbEntity
+  8
+Vypnutá
+100
+AcDbText
+ 10
+20
+ 20
+175
+ 30
+0
+ 40
+3
+  1
+Skrytý text na vypnuté hladině – Čerpadlo X
+100
+AcDbText
+  0
+TEXT
+  5
+161
+100
+AcDbEntity
+  8
+Zmrazená
+100
+AcDbText
+ 10
+20
+ 20
+168
+ 30
+0
+ 40
+3
+  1
+Text na zmrazené hladině
+100
+AcDbText
+  0
+INSERT
+  5
+162
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+ 66
+1
+  2
+CERPADLO
+ 10
+40
+ 20
+100
+ 30
+0
+  0
+ATTRIB
+  5
+163
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+35
+ 20
+107
+ 30
+0
+ 40
+2.5
+  1
+Čerpadlo P1
+100
+AcDbAttribute
+  2
+OZNACENI
+ 70
+0
+  0
+ATTRIB
+  5
+164
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+35
+ 20
+91
+ 30
+0
+ 40
+1.8
+  1
+5,5 kW
+100
+AcDbAttribute
+  2
+VYKON
+ 70
+0
+  0
+SEQEND
+  8
+Zařízení
+  0
+INSERT
+  5
+165
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+ 66
+1
+  2
+CERPADLO
+ 10
+70
+ 20
+100
+ 30
+0
+  0
+ATTRIB
+  5
+166
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+65
+ 20
+107
+ 30
+0
+ 40
+2.5
+  1
+Čerpadlo P2
+100
+AcDbAttribute
+  2
+OZNACENI
+ 70
+0
+  0
+ATTRIB
+  5
+167
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+65
+ 20
+91
+ 30
+0
+ 40
+1.8
+  1
+5,5 kW
+100
+AcDbAttribute
+  2
+VYKON
+ 70
+0
+  0
+SEQEND
+  8
+Zařízení
+  0
+INSERT
+  5
+168
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+ 66
+1
+  2
+CERPADLO
+ 10
+140
+ 20
+100
+ 30
+0
+  0
+ATTRIB
+  5
+169
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+135
+ 20
+107
+ 30
+0
+ 40
+2.5
+  1
+Čerpadlo P3 – záloha
+100
+AcDbAttribute
+  2
+OZNACENI
+ 70
+0
+  0
+ATTRIB
+  5
+16A
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbText
+ 10
+135
+ 20
+91
+ 30
+0
+ 40
+1.8
+  1
+7,5 kW
+100
+AcDbAttribute
+  2
+VYKON
+ 70
+0
+  0
+SEQEND
+  8
+Zařízení
+  0
+INSERT
+  5
+16B
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+  2
+SESTAVA
+ 10
+230
+ 20
+200
+ 30
+0
+  0
+INSERT
+  5
+16C
+100
+AcDbEntity
+  8
+Zařízení
+100
+AcDbBlockReference
+  2
+SESTAVA
+ 10
+60
+ 20
+50
+ 30
+0
+ 41
+0.8
+ 42
+0.8
+ 50
+90
+  0
+INSERT
+  5
+16D
+100
+AcDbEntity
+  8
+Potrubí
+ 62
+3
+100
+AcDbBlockReference
+  2
+VENTIL
+ 10
+150
+ 20
+130
+ 30
+0
+  0
+DIMENSION
+  5
+16E
+100
+AcDbEntity
+  8
+Kóty
+100
+AcDbDimension
+  2
+*D1
+ 10
+380
+ 20
+-10
+ 30
+0
+ 11
+200
+ 21
+-8
+ 31
+0
+ 70
+32
+  1
+
+ 42
+360
+100
+AcDbAlignedDimension
+ 13
+20
+ 23
+20
+ 33
+0
+ 14
+380
+ 24
+20
+ 34
+0
+  0
+VIEWPORT
+  5
+16F
+100
+AcDbEntity
+ 67
+1
+  8
+Výřezy
+100
+AcDbViewport
+ 10
+210
+ 20
+148.5
+ 30
+0
+ 40
+420
+ 41
+297
+ 68
+1
+ 69
+1
+ 12
+210
+ 22
+148.5
+ 17
+0
+ 27
+0
+ 37
+0
+ 16
+0
+ 26
+0
+ 36
+1
+ 45
+297
+ 51
+0
+ 90
+0
+  0
+LWPOLYLINE
+  5
+170
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0
+ 20
+0
+ 10
+420
+ 20
+0
+ 10
+420
+ 20
+297
+ 10
+0
+ 20
+297
+  0
+LWPOLYLINE
+  5
+171
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+370
+50
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+10
+ 20
+10
+ 10
+410
+ 20
+10
+ 10
+410
+ 20
+287
+ 10
+10
+ 20
+287
+  0
+VIEWPORT
+  5
+172
+100
+AcDbEntity
+ 67
+1
+  8
+Výřezy
+100
+AcDbViewport
+ 10
+200
+ 20
+170
+ 30
+0
+ 40
+360
+ 41
+220
+ 68
+2
+ 69
+2
+ 12
+200
+ 22
+125
+ 17
+0
+ 27
+0
+ 37
+0
+ 16
+0
+ 26
+0
+ 36
+1
+ 45
+270
+ 51
+0
+ 90
+0
+  0
+LWPOLYLINE
+  5
+173
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+250
+ 20
+10
+ 10
+410
+ 20
+10
+ 10
+410
+ 20
+50
+ 10
+250
+ 20
+50
+  0
+LINE
+  5
+174
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbLine
+ 10
+250
+ 20
+30
+ 30
+0
+ 11
+410
+ 21
+30
+ 31
+0
+  0
+TEXT
+  5
+175
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbText
+ 10
+255
+ 20
+38
+ 30
+0
+ 40
+5
+  1
+Ukázkový výkres – čerpací stanice
+100
+AcDbText
+  0
+TEXT
+  5
+176
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbText
+ 10
+255
+ 20
+18
+ 30
+0
+ 40
+3
+  1
+Kreslil: CAD prohlížeč   Měřítko: 1:1   Formát: A3
+100
+AcDbText
+  0
+MTEXT
+  5
+177
+100
+AcDbEntity
+ 67
+1
+  8
+Razítko
+100
+AcDbMText
+ 10
+20
+ 20
+40
+ 30
+0
+ 40
+3
+ 41
+200
+ 71
+1
+ 72
+1
+  1
+Poznámky:\P1. Rozměry jsou v milimetrech.\P2. Zařízení dle technické zprávy.
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+C
+100
+AcDbDictionary
+281
+1
+  0
+LAYOUT
+  5
+178
+330
+1A
+100
+AcDbPlotSettings
+  1
+
+  4
+ISO_A3
+  6
+
+ 40
+0
+ 41
+0
+ 42
+0
+ 43
+0
+ 44
+420
+ 45
+297
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0
+ 20
+0
+ 11
+420
+ 21
+297
+330
+1F
+  0
+LAYOUT
+  5
+179
+330
+1A
+100
+AcDbPlotSettings
+  1
+
+  4
+ISO_A3
+  6
+
+ 40
+0
+ 41
+0
+ 42
+0
+ 43
+0
+ 44
+420
+ 45
+297
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+100
+AcDbLayout
+  1
+Výkres A3
+ 70
+1
+ 71
+1
+ 10
+0
+ 20
+0
+ 11
+420
+ 21
+297
+330
+1B
+  0
+LAYOUT
+  5
+17A
+330
+1A
+100
+AcDbPlotSettings
+  1
+
+  4
+ISO_A3
+  6
+
+ 40
+0
+ 41
+0
+ 42
+0
+ 43
+0
+ 44
+420
+ 45
+297
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+100
+AcDbLayout
+  1
+Detail
+ 70
+1
+ 71
+2
+ 10
+0
+ 20
+0
+ 11
+297
+ 21
+210
+330
+1C
+  0
+ENDSEC
+  0
+EOF

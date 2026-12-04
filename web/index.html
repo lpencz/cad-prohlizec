@@ -1,0 +1,396 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright (C) 2026 CAD prohlížeč contributors -->
+<!-- Úvodní stránka webu. Šablona: tools/build-site.ts doplní značky {{…}} (verze, velikosti, datum). -->
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CAD prohlížeč – zdarma prohlížeč výkresů DWG a DXF</title>
+    <meta
+      name="description"
+      content="Rychlý open-source prohlížeč výkresů DWG a DXF pro Windows, Android a webový prohlížeč. Hladiny, hledání textu, export do PDF, tisk. Zdarma, licence GPL."
+    />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <meta property="og:title" content="CAD prohlížeč" />
+    <meta property="og:description" content="Rychlý open-source prohlížeč výkresů DWG a DXF pro Windows, Android a web." />
+    <meta property="og:image" content="screenshot-mobil.png" />
+    <style>
+      :root {
+        --bg: #f6f7f9;
+        --surface: #ffffff;
+        --text: #1d2026;
+        --muted: #5d6573;
+        --border: #dde1e7;
+        --accent: #2f6fde;
+        --accent-text: #ffffff;
+        --code: #eef1f5;
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #15171b;
+          --surface: #1f2228;
+          --text: #e8eaee;
+          --muted: #9aa3b2;
+          --border: #323741;
+          --accent: #5b92ff;
+          --accent-text: #0d1117;
+          --code: #2a2e36;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      a {
+        color: var(--accent);
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      header.top {
+        border-bottom: 1px solid var(--border);
+        background: var(--surface);
+      }
+      header.top .wrap {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: 60px;
+      }
+      header.top img {
+        width: 32px;
+        height: 32px;
+      }
+      header.top strong {
+        font-size: 18px;
+      }
+      header.top nav {
+        margin-left: auto;
+        display: flex;
+        gap: 18px;
+        font-size: 15px;
+      }
+      header.top nav a {
+        color: var(--text);
+        text-decoration: none;
+      }
+      header.top nav a:hover {
+        color: var(--accent);
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 48px;
+        align-items: center;
+        padding: 56px 0 40px;
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 44px);
+        line-height: 1.15;
+        margin: 0 0 16px;
+      }
+      .lead {
+        font-size: 19px;
+        color: var(--muted);
+        margin: 0 0 28px;
+      }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 22px;
+        border-radius: 10px;
+        font-weight: 600;
+        text-decoration: none;
+        border: 1px solid var(--border);
+        color: var(--text);
+        background: var(--surface);
+      }
+      .btn.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--accent-text);
+      }
+      .btn:hover {
+        filter: brightness(1.08);
+      }
+      .badges {
+        margin-top: 18px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+      .shot {
+        width: 100%;
+        border-radius: 22px;
+        border: 6px solid #0d0f12;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+        display: block;
+      }
+      section {
+        padding: 36px 0;
+        border-top: 1px solid var(--border);
+      }
+      h2 {
+        font-size: 26px;
+        margin: 0 0 20px;
+      }
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+        gap: 16px;
+      }
+      .feature {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 18px;
+      }
+      .feature h3 {
+        margin: 0 0 6px;
+        font-size: 17px;
+      }
+      .feature p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .downloads {
+        display: grid;
+        gap: 12px;
+      }
+      .dl {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 6px 20px;
+        align-items: center;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px 18px;
+      }
+      .dl.recommended {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 1px var(--accent);
+      }
+      .dl h3 {
+        margin: 0;
+        font-size: 17px;
+      }
+      .dl p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .dl .btn {
+        grid-row: span 2;
+        white-space: nowrap;
+      }
+      .dl.missing {
+        opacity: 0.55;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 1px 8px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--accent-text);
+        margin-left: 8px;
+        vertical-align: 2px;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      code {
+        background: var(--code);
+        padding: 1px 6px;
+        border-radius: 4px;
+        font-size: 13px;
+        word-break: break-all;
+      }
+      ul.plain {
+        padding-left: 20px;
+        margin: 0;
+      }
+      ul.plain li {
+        margin: 4px 0;
+      }
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 28px 0 40px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      @media (max-width: 760px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding-top: 32px;
+        }
+        .hero .shot {
+          max-width: 260px;
+          margin: 0 auto;
+        }
+        header.top nav {
+          display: none;
+        }
+        .dl {
+          grid-template-columns: 1fr;
+        }
+        .dl .btn {
+          grid-row: auto;
+          justify-self: start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <img src="icon.svg" alt="" />
+        <strong>CAD prohlížeč</strong>
+        <nav>
+          <a href="#funkce">Funkce</a>
+          <a href="#stazeni">Stažení</a>
+          <a href="app/">Spustit v prohlížeči</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="hero">
+        <div>
+          <h1>Prohlížeč výkresů DWG&nbsp;a&nbsp;DXF – rychlý, jednoduchý a zdarma</h1>
+          <p class="lead">
+            Otevřete výkres na počítači, v telefonu nebo přímo v prohlížeči. Hladiny, rozvržení, hledání textu,
+            export do PDF a tisk. Výkresy pouze zobrazuje, needituje je.
+          </p>
+          <div class="buttons">
+            <a class="btn primary" href="app/">▶ Spustit v prohlížeči</a>
+            <a class="btn" href="#stazeni">⬇ Stáhnout pro Windows a Android</a>
+          </div>
+          <div class="badges">Verze {{VERSION}} · aktualizováno {{DATE}} · open-source, licence GPL-3.0</div>
+        </div>
+        <img class="shot" src="screenshot-mobil.png" alt="Ukázka aplikace v telefonu s otevřeným výkresem" width="540" height="1056" />
+      </div>
+
+      <section id="funkce">
+        <h2>Co umí</h2>
+        <div class="features">
+          <div class="feature">
+            <h3>DWG i DXF</h3>
+            <p>DWG verze R13 až 2018 a novější, DXF všech verzí včetně češtiny ve starších kódových stránkách.</p>
+          </div>
+          <div class="feature">
+            <h3>Hladiny a rozvržení</h3>
+            <p>Zapínání a vypínání hladin, zobrazení jediné hladiny, model i listy rozvržení s výřezy.</p>
+          </div>
+          <div class="feature">
+            <h3>Hledání textu</h3>
+            <p>Najde texty, atributy i kóty bez ohledu na diakritiku a přiblíží na nalezené místo.</p>
+          </div>
+          <div class="feature">
+            <h3>Export a tisk</h3>
+            <p>Vektorové PDF na papír A4–A0, obrázky PNG, JPG a GIF, tisk na libovolnou tiskárnu.</p>
+          </div>
+          <div class="feature">
+            <h3>Rychlý i u velkých výkresů</h3>
+            <p>Výkres se zpracuje na pozadí a desítky tisíc objektů se posouvají a přibližují plynule.</p>
+          </div>
+          <div class="feature">
+            <h3>Myš i prsty</h3>
+            <p>Zoom kolečkem nebo dvěma prsty, celá obrazovka, světlé a tmavé pozadí, tloušťky čar.</p>
+          </div>
+          <div class="feature">
+            <h3>Soukromí</h3>
+            <p>Výkres se nikam neodesílá – zpracovává se jen ve vašem zařízení, i ve webové verzi.</p>
+          </div>
+          <div class="feature">
+            <h3>Svobodný software</h3>
+            <p>Zdrojový kód je otevřený pod licencí GPL-3.0. Bez reklam, bez registrace, zdarma.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="stazeni">
+        <h2>Stažení</h2>
+        <div class="downloads">
+          <div class="dl {{CLASS_EXE}}" data-os="windows">
+            <h3>Windows – instalátor EXE <span class="tag rec">doporučeno</span></h3>
+            <a class="btn primary" href="{{HREF_EXE}}" download>Stáhnout ({{SIZE_EXE}})</a>
+            <p>Windows 10 a 11 (64 bit). Přiřadí se k souborům .dwg a .dxf („Otevřít v…“).</p>
+          </div>
+          <div class="dl {{CLASS_MSI}}">
+            <h3>Windows – instalátor MSI</h3>
+            <a class="btn" href="{{HREF_MSI}}" download>Stáhnout ({{SIZE_MSI}})</a>
+            <p>Pro hromadnou instalaci ve firmách (skupinové zásady, Intune).</p>
+          </div>
+          <div class="dl {{CLASS_ZIP}}">
+            <h3>Windows – přenosná verze ZIP</h3>
+            <a class="btn" href="{{HREF_ZIP}}" download>Stáhnout ({{SIZE_ZIP}})</a>
+            <p>Bez instalace: rozbalte a spusťte <code>cad-prohlizec.exe</code>. Bez přiřazení k souborům .dwg/.dxf.</p>
+          </div>
+          <div class="dl {{CLASS_APK}}" data-os="android">
+            <h3>Android – APK <span class="tag rec">doporučeno</span></h3>
+            <a class="btn primary" href="{{HREF_APK}}" download>Stáhnout ({{SIZE_APK}})</a>
+            <p>Android 7 a novější (64bit ARM). Při instalaci povolte instalaci z tohoto zdroje.</p>
+          </div>
+          <div class="dl">
+            <h3>Webová verze</h3>
+            <a class="btn" href="app/">Spustit</a>
+            <p>Bez instalace v Chrome, Edge, Firefoxu i Safari. Vhodná pro rychlé nahlédnutí do výkresu.</p>
+          </div>
+        </div>
+        <p class="note">
+          Kontrolní součty SHA-256: <a href="download/SHA256SUMS.txt">SHA256SUMS.txt</a>. Instalátor pro Windows zatím není
+          podepsaný certifikátem – Windows SmartScreen proto může zobrazit upozornění „Neznámý vydavatel“; pokračujte
+          volbou <em>Další informace → Přesto spustit</em>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Známá omezení</h2>
+        <ul class="plain">
+          <li>DWG starší než R13 (AutoCAD 12 a dřívější) je potřeba uložit jako DXF.</li>
+          <li>TrueType písma se nahrazují čárovým písmem, formátování uvnitř odstavců (MTEXT) se ignoruje.</li>
+          <li>3D tělesa, OLE objekty a rastrové obrázky se nezobrazují (obrázky jen rámečkem).</li>
+          <li>Webová verze si nepamatuje soubory otevřené z disku – po zavření je otevřete znovu.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        © 2026 <a href="https://lpen.cz">Lpen.cz</a> a přispěvatelé · Licence
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0-or-later</a> ·
+        <a href="{{SOURCE_URL}}">Zdrojový kód</a> · Čtení DWG: GNU LibreDWG
+      </div>
+    </footer>
+
+    <script>
+      // Zvýraznit stažení pro systém návštěvníka
+      const ua = navigator.userAgent;
+      const os = /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'windows' : '';
+      for (const el of document.querySelectorAll('.dl[data-os]')) {
+        const mine = el.dataset.os === os;
+        el.classList.toggle('recommended', mine);
+        el.querySelector('.rec').hidden = !mine;
+      }
+    </script>
+  </body>
+</html>

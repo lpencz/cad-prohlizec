@@ -1,0 +1,14 @@
+"$schema" = "schemas/schema.json"
+
+[default]
+description = "Výběr a čtení výkresů na Androidu (SAF), soubory z „Otevřít v…“, uložení exportu, tisk."
+permissions = [
+  "allow-take-pending-uris",
+  "allow-open-document",
+  "allow-copy-to-cache",
+  "allow-release-uri",
+  "allow-prepare-export",
+  "allow-save-document",
+  "allow-print-pdf",
+  "allow-set-immersive",
+]

@@ -1,0 +1,726 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1009
+  9
+$DWGCODEPAGE
+  3
+ANSI_1250
+  9
+$INSUNITS
+ 70
+4
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1
+  9
+$PDMODE
+ 70
+0
+  9
+$EXTMIN
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$EXTMAX
+ 10
+200
+ 20
+120
+ 30
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+LTYPE
+ 70
+3
+  0
+LTYPE
+  2
+CONTINUOUS
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  2
+DASHED
+ 70
+0
+  3
+__ __ __
+ 72
+65
+ 73
+2
+ 40
+9
+ 49
+6
+ 49
+-3
+  0
+LTYPE
+  2
+CENTER
+ 70
+0
+  3
+____ _ ____ _
+ 72
+65
+ 73
+4
+ 40
+21
+ 49
+12
+ 49
+-3
+ 49
+3
+ 49
+-3
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+ 70
+8
+  0
+LAYER
+  2
+0
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+StÏny
+ 70
+0
+ 62
+7
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+Osy
+ 70
+0
+ 62
+1
+  6
+CENTER
+  0
+LAYER
+  2
+PotrubÌ
+ 70
+0
+ 62
+5
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+SkrytÈ hrany
+ 70
+0
+ 62
+8
+  6
+DASHED
+  0
+LAYER
+  2
+Texty
+ 70
+0
+ 62
+3
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+KÛty
+ 70
+0
+ 62
+2
+  6
+CONTINUOUS
+  0
+LAYER
+  2
+ärafy
+ 70
+0
+ 62
+9
+  6
+CONTINUOUS
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+ 70
+2
+  0
+STYLE
+  2
+STANDARD
+ 70
+0
+ 40
+0
+ 41
+1
+ 50
+0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  2
+ISOCP
+ 70
+0
+ 40
+0
+ 41
+0.8
+ 50
+15
+ 71
+0
+ 42
+2.5
+  3
+isocp.shx
+  4
+
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  8
+0
+  2
+ZNACKA
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+ZNACKA
+  1
+
+  0
+CIRCLE
+  8
+0
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+4
+  0
+LINE
+  8
+0
+ 10
+-4
+ 20
+0
+ 30
+0
+ 11
+4
+ 21
+0
+ 31
+0
+  0
+ATTDEF
+  8
+0
+ 10
+5
+ 20
+-1
+ 30
+0
+ 40
+2
+  1
+0
+  3
+»Ìslo
+  2
+CISLO
+ 70
+0
+  0
+ENDBLK
+  8
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+POLYLINE
+  8
+StÏny
+ 66
+1
+ 10
+0
+ 20
+0
+ 30
+0
+ 70
+1
+  0
+VERTEX
+  8
+StÏny
+ 10
+0
+ 20
+0
+ 30
+0
+  0
+VERTEX
+  8
+StÏny
+ 10
+200
+ 20
+0
+ 30
+0
+  0
+VERTEX
+  8
+StÏny
+ 10
+200
+ 20
+120
+ 30
+0
+  0
+VERTEX
+  8
+StÏny
+ 10
+0
+ 20
+120
+ 30
+0
+  0
+SEQEND
+  8
+StÏny
+  0
+POLYLINE
+  8
+PotrubÌ
+ 66
+1
+ 10
+0
+ 20
+0
+ 30
+0
+ 70
+1
+  0
+VERTEX
+  8
+PotrubÌ
+ 10
+20
+ 20
+20
+ 30
+0
+  0
+VERTEX
+  8
+PotrubÌ
+ 10
+60
+ 20
+20
+ 30
+0
+ 42
+0.5
+  0
+VERTEX
+  8
+PotrubÌ
+ 10
+60
+ 20
+60
+ 30
+0
+  0
+VERTEX
+  8
+PotrubÌ
+ 10
+20
+ 20
+60
+ 30
+0
+  0
+SEQEND
+  8
+PotrubÌ
+  0
+TEXT
+  8
+Texty
+ 10
+10
+ 20
+105
+ 30
+0
+ 40
+6
+  1
+Form·t R12 ñ kÛdov· str·nka 1250
+  0
+TEXT
+  8
+Texty
+ 10
+10
+ 20
+95
+ 30
+0
+ 40
+4
+  1
+DvÌ¯ka, öÚ˘ra, ùuh˝k, ÔolÌËek, Ÿvaly
+  0
+TEXT
+  8
+Texty
+ 10
+10
+ 20
+85
+ 30
+0
+ 40
+4
+  1
+Unicode escape: \U+010Cesko \U+017Dlu\U+0165ou\U+010Dk\U+00FD
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+90
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+95
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».1
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+105
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+110
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».2
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+120
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+125
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».3
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+135
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+140
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».4
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+150
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+155
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».5
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+INSERT
+  8
+Za¯ÌzenÌ
+ 66
+1
+  2
+ZNACKA
+ 10
+165
+ 20
+40
+ 30
+0
+  0
+ATTRIB
+  8
+Za¯ÌzenÌ
+ 10
+170
+ 20
+39
+ 30
+0
+ 40
+2
+  1
+».6
+  2
+CISLO
+ 70
+0
+  0
+SEQEND
+  8
+Za¯ÌzenÌ
+  0
+ARC
+  8
+Osy
+ 10
+150
+ 20
+80
+ 30
+0
+ 40
+20
+ 50
+0
+ 51
+270
+  0
+ENDSEC
+  0
+EOF

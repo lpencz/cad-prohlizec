@@ -1,0 +1,17 @@
+[package]
+name = "tauri-plugin-cadhost"
+version = "0.1.0"
+description = "Nativní doplněk CAD prohlížeče pro Android (SAF, trvalá oprávnění, Otevřít v…)"
+authors = ["CAD prohlížeč contributors"]
+license = "GPL-3.0-or-later"
+edition = "2021"
+rust-version = "1.77"
+links = "tauri-plugin-cadhost"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }

@@ -1,0 +1,45 @@
+{
+  "name": "cad-prohlizec",
+  "version": "0.1.0",
+  "description": "CAD prohlížeč – rychlý open-source prohlížeč výkresů DWG a DXF pro Windows a Android",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "gen:testdata": "tsx tools/gen-testdata.ts",
+    "build:site": "tsx tools/build-site.ts",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@lucide/svelte": "^1.87.0",
+    "@mlightcad/libredwg-web": "^0.9.8",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "@tauri-apps/plugin-fs": "^2.8.0",
+    "earcut": "^3.2.4",
+    "gifenc": "^1.0.3",
+    "i18next": "^27.2.10",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tauri-apps/cli": "^2.13.0",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

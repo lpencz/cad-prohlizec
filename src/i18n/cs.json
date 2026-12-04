@@ -1,0 +1,208 @@
+{
+  "app": {
+    "name": "CAD prohlížeč",
+    "tagline": "Rychlý prohlížeč výkresů DWG a DXF"
+  },
+  "toolbar": {
+    "open": "Otevřít",
+    "openHint": "Otevřít výkres (Ctrl+O)",
+    "recent": "Nedávné",
+    "layers": "Hladiny",
+    "layersHint": "Hladiny (Ctrl+L)",
+    "search": "Hledat",
+    "searchHint": "Hledat text (Ctrl+F)",
+    "zoomIn": "Přiblížit (+)",
+    "zoomOut": "Oddálit (−)",
+    "zoomExtents": "Zoom na vše (F)",
+    "zoomWindow": "Zoom oknem (tažením vyberte oblast)",
+    "fullscreen": "Celá obrazovka (F11)",
+    "exitFullscreen": "Ukončit celou obrazovku (Esc)",
+    "export": "Export (PDF, PNG, JPG, GIF)",
+    "print": "Tisk (Ctrl+P)",
+    "background": "Přepnout pozadí (tmavé/světlé)",
+    "lineweights": "Zobrazit tloušťky čar",
+    "about": "O aplikaci",
+    "more": "Další"
+  },
+  "start": {
+    "title": "Otevřete výkres",
+    "subtitle": "Podporované formáty: DWG (R13 až 2018+) a DXF (všechny verze).",
+    "openButton": "Otevřít soubor…",
+    "dropHint": "nebo soubor přetáhněte sem",
+    "samples": "Ukázkové výkresy",
+    "recentEmpty": "Zatím jste neotevřeli žádný výkres."
+  },
+  "recent": {
+    "title": "Nedávné výkresy",
+    "empty": "Zatím jste neotevřeli žádný výkres.",
+    "clear": "Vymazat seznam",
+    "cleared": "Seznam nedávných výkresů byl vymazán (soubory zůstaly beze změny).",
+    "removed": "Výkres „{{name}}“ byl odebrán ze seznamu.",
+    "undo": "Vrátit",
+    "remove": "Odebrat ze seznamu",
+    "openOther": "Otevřít jiný výkres…",
+    "now": "právě teď",
+    "today": "dnes {{value}}",
+    "yesterday": "včera {{value}}",
+    "date": "{{value}}",
+    "android": "Úložiště zařízení",
+    "web": "Web"
+  },
+  "drop": {
+    "title": "Pusťte soubor pro otevření",
+    "hint": "DWG nebo DXF"
+  },
+  "progress": {
+    "read": "Čtení souboru…",
+    "convert": "Převod DWG (LibreDWG)…",
+    "parse": "Zpracování výkresu…",
+    "build": "Příprava geometrie…",
+    "render": "Vykreslování…"
+  },
+  "status": {
+    "model": "Model",
+    "layout": "Rozvržení",
+    "noFile": "Žádný výkres",
+    "entities": "{{count}} entit",
+    "units": {
+      "0": "",
+      "1": "in",
+      "2": "ft",
+      "4": "mm",
+      "5": "cm",
+      "6": "m",
+      "7": "km"
+    }
+  },
+  "layers": {
+    "title": "Hladiny",
+    "count": "{{visible}} z {{total}} viditelných",
+    "searchPlaceholder": "Hledat hladinu…",
+    "showAll": "Zobrazit vše",
+    "hideAll": "Skrýt vše",
+    "showFiltered": "Zobrazit nalezené",
+    "hideFiltered": "Skrýt nalezené",
+    "isolate": "Zobrazit jen tuto hladinu",
+    "rowHint": "Klepnutím přepnete viditelnost",
+    "frozen": "Ve výkresu zmrazená",
+    "locked": "Ve výkresu zamčená",
+    "none": "Tento výkres neobsahuje žádné hladiny.",
+    "noMatch": "Žádná hladina neodpovídá hledání."
+  },
+  "search": {
+    "title": "Hledat text",
+    "placeholder": "Hledat ve výkresu…",
+    "exact": "Rozlišovat velikost písmen a diakritiku",
+    "exactShort": "Aa",
+    "wholeWord": "Jen celá slova",
+    "wholeWordShort": "Slovo",
+    "prev": "Předchozí (Shift+Enter)",
+    "next": "Další (Enter, F3)",
+    "counter": "{{current}} / {{total}}",
+    "found": "Nalezeno: {{count}}",
+    "truncated": "Zobrazeno prvních {{count}} výsledků, upřesněte hledání.",
+    "noResults": "Nic nenalezeno.",
+    "noTexts": "Výkres neobsahuje žádné texty.",
+    "hint": "Hledá v textech, odstavcích, atributech, kótách a názvech bloků, včetně textů vnořených v blocích. Velikost písmen a diakritika se ve výchozím stavu ignorují.",
+    "hiddenLayer": "Na skryté hladině – po výběru se hladina zobrazí",
+    "layerShown": "Zobrazena hladina: {{list}}",
+    "inBlock": "blok {{name}}",
+    "layer": "hladina {{name}}",
+    "tag": "atribut {{tag}}",
+    "kind": {
+      "TEXT": "Text",
+      "MTEXT": "Odstavec",
+      "ATTRIB": "Atribut",
+      "DIM": "Kóta",
+      "MLEADER": "Odkaz",
+      "BLOCK": "Blok"
+    }
+  },
+  "layouts": {
+    "model": "Model"
+  },
+  "errors": {
+    "title": "Výkres se nepodařilo otevřít",
+    "unknownFormat": "Soubor není výkres DXF ani DWG, nebo má neznámý formát.",
+    "emptyFile": "Soubor je prázdný.",
+    "corrupted": "Soubor je poškozený nebo neúplný a nelze ho přečíst.",
+    "unsupportedDwgVersion": "Tato verze DWG ({{detail}}) není podporována. Zkuste výkres uložit jako DXF nebo novější DWG.",
+    "dwgNotAvailable": "Načítání DWG ({{detail}}) není v této sestavě dostupné. Výkres uložte jako DXF.",
+    "tooLarge": "Soubor je příliš velký pro dostupnou paměť.",
+    "readFailed": "Soubor nelze přečíst. Zkontrolujte, zda existuje a máte k němu oprávnění.",
+    "fileMissing": "Soubor už na původním místě není – mohl být přesunut, přejmenován nebo smazán, případně je odpojený disk či síťová složka.",
+    "accessDenied": "K souboru nemáte přístup. Na Androidu může jít o zrušené oprávnění – otevřete soubor znovu přes „Otevřít“.",
+    "removeFromRecent": "Odebrat ze seznamu",
+    "internal": "Při zpracování výkresu došlo k neočekávané chybě.",
+    "details": "Podrobnosti",
+    "close": "Zavřít",
+    "unsupportedEntities": "Některé objekty nejsou podporovány a nezobrazí se: {{list}}",
+    "warnings": "Upozornění při načítání",
+    "images": "Rastrové obrázky ({{count}}) se nezobrazují, vyznačen je jen jejich rámeček."
+  },
+  "about": {
+    "title": "O aplikaci",
+    "version": "Verze {{version}}",
+    "built": "Sestaveno {{date}}",
+    "description": "Open-source prohlížeč výkresů DWG a DXF pro Windows a Android. Výkresy pouze zobrazuje, needituje je.",
+    "license": "Licence",
+    "licenseText": "Tento program je svobodný software: můžete jej šířit a upravovat podle ustanovení GNU General Public License verze 3 nebo (podle vaší volby) jakékoli pozdější verze, vydané Free Software Foundation. Program je šířen v naději, že bude užitečný, ale BEZ JAKÉKOLI ZÁRUKY.",
+    "licenseLink": "Plné znění licence GPL-3.0",
+    "source": "Zdrojový kód",
+    "libraries": "Použité knihovny a jejich licence",
+    "library": "Knihovna",
+    "purpose": "Účel",
+    "licenseCol": "Licence",
+    "close": "Zavřít"
+  },
+  "export": {
+    "title": "Export výkresu",
+    "format": "Formát",
+    "formatHint": {
+      "pdf": "Vektorový – ostrý při libovolném přiblížení, vhodný k tisku.",
+      "png": "Obrázek bez ztráty kvality.",
+      "jpg": "Menší obrázek, mírně ztrátová komprese.",
+      "gif": "Obrázek s paletou 256 barev (nejvýše 4000 px)."
+    },
+    "range": "Rozsah",
+    "rangeExtents": "Celý výkres",
+    "rangeSheet": "Celý list",
+    "rangeView": "Aktuální pohled",
+    "paper": "Papír",
+    "paperLayout": "Podle rozvržení (1:1)",
+    "orientation": "Orientace",
+    "orient": {
+      "auto": "Automaticky",
+      "portrait": "Na výšku",
+      "landscape": "Na šířku"
+    },
+    "resolution": "Rozlišení (delší strana)",
+    "px": "{{size}} px",
+    "background": "Pozadí",
+    "bgWhite": "Bílé",
+    "bgDark": "Tmavé (jako obrazovka)",
+    "colors": "Barvy",
+    "colorsColor": "Barevně",
+    "colorsMono": "Černobíle",
+    "lineweights": "Tloušťky čar",
+    "note": "Exportuje se rozvržení „{{layout}}“ s hladinami, které jsou právě zobrazené.",
+    "run": "Exportovat",
+    "rendering": "Vykresluji… {{percent}} %",
+    "encoding": "Ukládám obrázek…",
+    "saved": "Uloženo: {{name}}",
+    "empty": "Rozvržení je prázdné – není co exportovat.",
+    "failed": "Export se nepodařil: {{detail}}"
+  },
+  "print": {
+    "title": "Tisk výkresu",
+    "run": "Tisknout",
+    "note": "Tiskne se rozvržení „{{layout}}“ s hladinami, které jsou právě zobrazené. Tiskárnu a počet kopií zvolíte v dalším kroku.",
+    "preparing": "Připravuji tisk…",
+    "failed": "Tisk se nepodařil: {{detail}}"
+  },
+  "common": {
+    "close": "Zavřít",
+    "cancel": "Zrušit",
+    "ok": "OK"
+  }
+}
